@@ -1,0 +1,7 @@
+*User is expected to enter their user path and their file path
+
+*enter user path here*  (Get-CimInstance -ClassName Win32_OperatingSystem) | Out-File -FilePath *enter file path here*
+*enter user path here*  (hostname) | Out-File -FilePath *enter file path here* (also add -append to add to the file)
+*enter user path here*  (Get-CimInstance -ClassName Win32_Processor) | Out-File -FilePath *enter file path here* (also add -append to add to the file)
+*enter user path here*  (Get-CimInstance -ClassName Win32_PhysicalMemory) | Out-File -FilePath *enter file path here* (also add -append to add to the file)
+*enter user path here*  (Get-NetIPConfiguration) | Out-File -FilePath *enter file path here* (also add -append to add to the file)
